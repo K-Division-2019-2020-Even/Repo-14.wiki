@@ -1,2 +1,33 @@
+# NEED STATEMENT
+##  Automatic Titrating Robot
+
+A pharmaceutical company handles many analytical tests everyday. Titration is simple but essential step in the process. Company wishes to have a machine, that conducts the titration of chemicals so that chemist can focus on more complicated analytical tools.
+
+## 1.1 Question and answer
+|Sl No|Questions|Answers|Objectives/Functions/Constraints|
+|-----|---------|-------|--------------------------------|
+|1|Should the machine be Completely Automatic or semi automatic?|Semi automatic|Objective|
+|2|Should the machine be fixed or portable?|Fixed|Objective|
+|3|What should be the maximum Weight of the machine?|2-3 kgs|Constraint|
+|4|What should be the size of the machine?|(1.5*1.5) ft^2|Constraint|
+|5|Should the machine be user friendly?|Yes|Objective|
+|6|How many hours do you want the machine to work continuously?|3 hours Continuously|Constraint| 
+|7|What actually the machine should perform?|Shake the conical flask until the color gets changed|Function|
+||  |Should give the alert once the titration gets completed|Function|
+| | |Stop the dropping of solution once the Alert is given|Function|
+|
+
+
+
+
+
+
+
+
+
+
+
+
 # Problem definition :
 Design a semiautomatic titrating machine which is user friendly and safe (Leakage proof) Working efficiently and accurately on the domestic source.This machine should be of mass 2-3 kg’s and also portable.This should fit in the volume of 1.5*1.5*3 feets,considering that budget should not exceed 4000.The machine should be able to work continuously for 3 hours.This machine should shake the conical flask and should stop when colour getschanged and the dropping of the solution from the burette should be stopped.This machine should give alert when the titration gets completed and also should be able to give an alert if the solution filled in the burette is more or less than the beginning point.
+
