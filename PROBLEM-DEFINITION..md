@@ -13,9 +13,24 @@ A pharmaceutical company handles many analytical tests everyday. Titration is si
 |5|Should the machine be user friendly?|Yes|Objective|
 |6|How many hours do you want the machine to work continuously?|3 hours Continuously|Constraint| 
 |7|What actually the machine should perform?|Shake the conical flask until the color gets changed|Function|
-||  |Should give the alert once the titration gets completed|Function|
-| | |Stop the dropping of solution once the Alert is given|Function|
-|
+|8|Should the machine  give an alert once the titration gets completed|Yes|Function|
+|9|What else should the machine do after alerting |Stop the dropping of solution once the Alert is given|Function|
+|10|On Which power source does the machine should work|Domestic electric supply|Objective|
+|11|Which are some other qualities  that you want the machine to have|Accuracy and efficiency|Objective|
+
+## 1.2 Basic Survey and Requirements
+
+|Sl no|Observation from Surveys|Requirements|
+|------|-----------------------|------------|
+|1|Weight of the machine|Moderate weight so that it can be transportable though it is not portable|
+|2|No. of operations|Machine should work for atleast 3 hours continuously|
+|3|Cost|Machine should be a high quality product built with minimum budget|
+|4|Material to be used|Glasses as component of experiment|
+
+## 1.3 Identifying client's objectives
+Step 1 
+
+   
 
 
 
