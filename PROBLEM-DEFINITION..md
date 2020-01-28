@@ -37,6 +37,9 @@ A pharmaceutical company handles many analytical tests everyday. Titration is si
 |4|Machine should work on domestic electric supply|
 |5|Machine may not be portable(fixed)|
 
+### Problem Definition Version(1.1)
+Design a semi automatic, user friendly titrating machine of higher accuracy and efficiency which should be capable of working on domestic electric supply which is fixed to a specified spot.
+
 
 ## 1.4 Identifying client's constraints
 
@@ -46,6 +49,10 @@ A pharmaceutical company handles many analytical tests everyday. Titration is si
 |2|Cost should be within 4000/-|
 |3|Machine should work at least for 3 hours|
 |4|Machine should weigh in between 2-3 kgs|
+
+### Problem Definition Version(1.2)
+
+Design a semi automatic, user friendly titrating machine of higher accuracy and efficiency which should be capable of working on domestic electric supply which is fixed to a specified spot.The machine should be of size (1.5*1.5)sq.ft and should weigh between 2-3 kgs whose cost must be within 4000/- and should work at least for 3 hours .
 
 
 ## 1.5 Establish Functions
