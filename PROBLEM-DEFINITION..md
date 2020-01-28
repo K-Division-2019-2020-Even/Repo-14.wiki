@@ -40,7 +40,7 @@ A pharmaceutical company handles many analytical tests everyday. Titration is si
 
 ## 1.4 Identifying client's constraints
 
-|Sl no| Objectives|
+|Sl no| Constraints|
 |----|-----------|
 |1|Size of the machine should be (1.5*1.5)sq.ft|
 |2|Cost should be within 4000/-|
@@ -50,23 +50,16 @@ A pharmaceutical company handles many analytical tests everyday. Titration is si
 
 ## 1.5 Establish Functions
 
-|Sl no| Objectives|
+|Sl no| Functions|
 |----|-----------|
-|
+|1|Store the titrant and analyte|
+|2|Dropping the analyte|
+|3|Shake the conical flask|
+|4|Sense color change|
+|5|Alert user|
+|6|Receive power from source|
 
-   
+## Problem Definition Version(1.3):-
 
-
-
-
-
-
-
-
-
-
-
-
-# Problem definition :
 Design a semiautomatic titrating machine which is user friendly and safe (Leakage proof) Working efficiently and accurately on the domestic source.This machine should be of mass 2-3 kg’s and also portable.This should fit in the volume of 1.5*1.5*3 feets,considering that budget should not exceed 4000.The machine should be able to work continuously for 3 hours.This machine should shake the conical flask and should stop when colour getschanged and the dropping of the solution from the burette should be stopped.This machine should give alert when the titration gets completed and also should be able to give an alert if the solution filled in the burette is more or less than the beginning point.
 
