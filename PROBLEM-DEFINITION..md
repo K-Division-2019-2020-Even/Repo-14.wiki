@@ -28,7 +28,31 @@ A pharmaceutical company handles many analytical tests everyday. Titration is si
 |4|Material to be used|Glasses as component of experiment|
 
 ## 1.3 Identifying client's objectives
-Step 1 
+
+|Sl no| Objectives|
+|----|-----------|
+|1|Machine should be semi automatic|
+|2|Machine should be user friendly|
+|3|Machine should be of higher accuracy and efficiency|
+|4|Machine should work on domestic electric supply|
+|5|Machine may not be portable(fixed)|
+
+
+## 1.4 Identifying client's constraints
+
+|Sl no| Objectives|
+|----|-----------|
+|1|Size of the machine should be (1.5*1.5)sq.ft|
+|2|Cost should be within 4000/-|
+|3|Machine should work at least for 3 hours|
+|4|Machine should weigh in between 2-3 kgs|
+
+
+## 1.5 Establish Functions
+
+|Sl no| Objectives|
+|----|-----------|
+|
 
    
 
