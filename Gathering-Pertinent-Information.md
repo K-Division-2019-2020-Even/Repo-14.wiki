@@ -1,4 +1,4 @@
-# AUTOMATIC TITRATING MACHINE
+# 1. AUTOMATIC TITRATING MACHINE
 
 This is a process that first semester Chemistry students are all too familiar with. You place an erlenmeyer flask or beaker containing a known volume of an acid with an unknown pH with a little indicator like phenolphthalein under a burette containing a strong base with a known molarity or pH. Slowly you drip the base into the acid, mixing it frequently until the indicator just turns pink. At that point, you can use the known pH of your base, and the amounts of acid and base used in your reaction to calculate the original pH or molarity of your acid.
 
@@ -62,3 +62,62 @@ In the final design, the light sensor and LED were moved so that the light shine
 
 ## Step 7: In the End...
 Finally, our model was ready and it worked properly....!
+# 2.AUTOMATIC POTENTIOMETRIC TITRATOR
+![](http://www.spectralabinstruments.com/img/portfolio/titrators_small.jpg)
+
+## Description
+We offer range of Automated Laboratory Titrators. Automated Titrator is an essential analytical instrument for quality control and chemical analysis. Both Potentiometric Titrators & Karl Fischer Titrators are important laboratory instruments. All Spectralab titrators are compact titrators & are capable of detecting multiple equivalence points.
+
+The automatic Potentiometric Titrator is useful for titration types such as Acid base titrations, Non-aqueous titrations, Redox titrations, Argentometric titrations, Precipitation titrations, Complexometric titrations, pH stat titrations, Enzymatic titrations, EDTA titrations, TAN/TBN titrations, diazotization titrations etc. With these facilities it can work as acid base titrator, Redox titrator, Argentometric titrator, Precipitation titrator, Complexometric titrator, pH stat titrator, Enzymatic titrator, EDTA titrator, TAN/TBN titrator, diazotization titrator etc.
+
+
+##  Applications Industry
+Chemical, Pharma, Dairy, Biotechnology, Fertilizer, Petrochemicals, Waters, Dyes, Paints, Food & Beverage , oil , distilleries, cosmetics, steel etc.
+
+
+ ## Titration Type
+Acid base titrations, Non-aqueous titrations, Redox titrations, Argentometric titrations, Precipitation titrations, Complexometric titrations, Enzymatic titrations, EDTA titrations, TAN/TBN titrations etc.
+
+
+ ## Facilities
+Blank, back titration, 4 modes, 3 methods, optional KF, optional pH stats, interchangeable burette, several result units, store 51 user methods, store 10 formulae in sample mode & 3 formulae in Normality mode, Normality transfer to sample mode, standard deviation, Linearity , 10 reports stored, Graphics
+
+
+ ## Features
+Versatile, Advanced Microcontroller, user friendly, powerful, GLP Compliance, CFR 21 PART 11, Complaint IQ, OQ, PQ, Calibration, Traceability, PC Connectivity, Result on display, Printer, Corrosion resistant fiber body.
+
+
+ ## Reports
+Burette factor, start criteria, stop criteria, Dilution factor, Titration no. Date & Time, Instrument Sr,No. Organisation Name, Vast data points, 11 end points, Statistics, Standard Deviation, Relative std, Deviation, Linearity, ml/ time curve, reaction kinetics, “S” / Derivative Curve.
+
+# 3.Automated titration machine
+![](https://cdn.instructables.com/FGX/J03G/IIAMC4BW/FGXJ03GIIAMC4BW.LARGE.jpg?auto=webp&frame=1&fit=bounds)
+## Step 1: Materials
+![](https://cdn.instructables.com/FKT/JOWM/IIAMC4NR/FKTJOWMIIAMC4NR.LARGE.jpg?auto=webp&frame=1&fit=bounds)
+![](https://cdn.instructables.com/FLV/HB5F/IIAMC4NS/FLVHB5FIIAMC4NS.LARGE.jpg?auto=webp&frame=1&crop=3:2&width=413&fit=bounds)
+
+1.An Arduino
+
+2.A steppermotor
+
+3.A steppermotor driver
+
+4.An LCD keypad shield
+
+5.A syringe
+
+6.materials for the casing
+## Step 2: Assembly
+![](https://cdn.instructables.com/FBQ/DJTT/IHXTHJBD/FBQDJTTIHXTHJBD.LARGE.jpg?auto=webp&frame=1&fit=bounds)
+Electronics:
+Connect the steppermotor with the motorcontroller to the Arduino according to the picture above.
+
+Syringe:
+Attach the steppermotor to the syringe in such a way that every rotation moves the syringe a little bit. (see 2nd picture)
+
+casing:
+You can make the casing however you want. We chose for aluminum with acrylic plates on the sides.
+## Step 3: Programming
+To program the steppermotor and the LCD with the buttons you need two pieces of code.
+
+I put them in seperately and also combined them into a simple example program to show how you can use the code. The example program makes the steppermotor start running if you press the right button and will stop running if you press the left button. It will also show "running" on the LCD screen while the motor is running.
