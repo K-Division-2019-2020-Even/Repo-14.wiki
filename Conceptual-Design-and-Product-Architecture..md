@@ -1,4 +1,4 @@
-# ESTABLISHING THE FUNCTION:
+#2.1 ESTABLISHING THE FUNCTION:
 |Sl. No|	Function|
 |------|----------------|
 |1|   It should hold the burette. |
@@ -18,7 +18,8 @@
 
 
 
-# FUNCTION TREE:
+# 2.2 FUNCTION TREE:
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-14/blob/master/EXploration1.jpg?raw=true)
+# 2.3 FUNCTION CLUSTERING:
                                          
