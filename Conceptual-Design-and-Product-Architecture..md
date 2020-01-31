@@ -1,4 +1,4 @@
-#2.1 ESTABLISHING THE FUNCTION:
+# 2.1 ESTABLISHING THE FUNCTION:
 |Sl. No|	Function|
 |------|----------------|
 |1|   It should hold the burette. |
