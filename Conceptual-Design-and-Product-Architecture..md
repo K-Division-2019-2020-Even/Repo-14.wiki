@@ -23,4 +23,9 @@
 ![](https://github.com/K-Division-2019-2020-Even/Repo-14/blob/master/ft1.jpg?raw=true)
 # 2.3 FUNCTION CLUSTERING:
 ![](https://github.com/K-Division-2019-2020-Even/Repo-14/blob/master/ft2.1.jpg?raw=true)
+2.3.1 CONCEPT IDENTIFIED:
+1. Burette handling unit.
+2. Beaker handling unit.
+3. Indicating unit.
+4.Power recieving unit.
                                          
