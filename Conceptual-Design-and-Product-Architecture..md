@@ -20,6 +20,6 @@
 
 # 2.2 FUNCTION TREE:
 
-![](https://github.com/K-Division-2019-2020-Even/Repo-14/blob/master/EXploration1.jpg?raw=true)
+![](https://github.com/K-Division-2019-2020-Even/Repo-14/blob/master/ft1.jpg?raw=true)
 # 2.3 FUNCTION CLUSTERING:
                                          
