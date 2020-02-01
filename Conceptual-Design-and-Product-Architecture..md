@@ -27,5 +27,5 @@
 1. Burette handling unit.
 2. Beaker handling unit.
 3. Indicating unit.
-4.Power recieving unit.
+4. Power recieving unit.
                                          
