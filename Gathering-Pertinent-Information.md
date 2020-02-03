@@ -145,7 +145,7 @@ A stepper motor, also known as step motor or stepping motor, is a brushless DC e
 
 Switched reluctance motors are very large stepping motors with a reduced pole count, and generally are closed-loop commutated.
 
-https://rukminim1.flixcart.com/image/704/704/jdj4k280/learning-toy/g/y/s/stepper-motor-5v-robocraze-original-imaf28g3ce6xysar.jpeg?q=70
+![](https://rukminim1.flixcart.com/image/704/704/jdj4k280/learning-toy/g/y/s/stepper-motor-5v-robocraze-original-imaf28g3ce6xysar.jpeg?q=70)
 
 ## 4.Servo motor
 A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
@@ -156,37 +156,37 @@ Servomotors are not a specific class of motor, although the term servomotor is o
 
 
 ## 5.Burette
+Definition of burette
+: a graduated glass tube with a small aperture and stopcock for delivering measured quantities of liquid or for measuring the liquid or gas received or discharged
 
-
+![](https://assets.fishersci.com/TFS-Assets/CCG/product-images/12401567_GRP_A.JPG-650.jpg)
 
 ## 6.Burette stand
 
-
+![](https://5.imimg.com/data5/KH/RR/MY-16654292/burette-stand-500x500.jpg)
 
 ## 7.Conical flask or beaker
-
-
+![](https://images-na.ssl-images-amazon.com/images/I/21S8QQp-0BL.jpg)
+![](https://5.imimg.com/data5/XN/AD/MY-27173992/500ml-glass-beakers-500x500.jpg)
 ## 8.Color sensor
 
+![](https://lh4.googleusercontent.com/proxy/cNw2zxyvNjPjjE4x3MT4X4pGzGiCf0fAHf9F2Tl28k_baCdD50X0uINeODx5lP7HXU7pIN6Gekvo3L-nkYAulYoV1S7CFzy_)
 
 ## 9.Buzzer
 
+![](https://cdn11.bigcommerce.com/s-3fd3md1ghs/images/stencil/1280x1280/products/27453/8392/MB27A__68473.1561069479.jpg?c=2&imbypass=on)
 
 
-##10.LED light
+## 11.Jumper wire
+
+![](https://images-na.ssl-images-amazon.com/images/I/81iaEqYHO2L._SL1500_.jpg)
 
 
+## 12.Relay module
 
-##11.Jumper wire
+![](https://i1.wp.com/centrado-tech.com/wp-content/uploads/2019/09/I-j-Relay-Module-5V-10A-2-Channel-Relay-Module.jpg?fit=650%2C650&ssl=1)
 
-
-
-
-##12.Relay module
-
-
-
-##13.Stepper motor driver
+## 13.Stepper motor driver
 
 Stepper motors enable accurate positioning with ease. They are used in various types of equipment for accurate rotation angle and speed control using pulse signals. Stepper motors generate high torque with a compact body, and are ideal for quick acceleration and response. Stepper motors also hold their position at stop, due to their mechanical design. Stepper motor solutions consist of a driver (takes pulse signals in and converts them to motor motion) and a stepper motor.
 
