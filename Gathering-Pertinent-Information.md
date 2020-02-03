@@ -121,3 +121,73 @@ You can make the casing however you want. We chose for aluminum with acrylic pla
 To program the steppermotor and the LCD with the buttons you need two pieces of code.
 
 I put them in seperately and also combined them into a simple example program to show how you can use the code. The example program makes the steppermotor start running if you press the right button and will stop running if you press the left button. It will also show "running" on the LCD screen while the motor is running.
+
+# Components required for our project
+
+## 1.Arduino UNO
+Arduino Uno is a microcontroller board based on the ATmega328P (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.. You can tinker with your UNO without worring too much about doing something wrong, worst case scenario you can replace the chip for a few dollars and start over again. "Uno" means one in Italian and was chosen to mark the release of Arduino Software (IDE) 1.0. The Uno board and version 1.0 of Arduino Software (IDE) were the reference versions of Arduino, now evolved to newer releases. The Uno board is the first in a series of USB Arduino boards, and the reference model for the Arduino platform; for an extensive list of current, past or outdated boards see the Arduino index of boards. You can find here your board warranty informations.
+
+![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/0/a000066_iso_5.jpg)
+
+
+
+## 2.DC motor
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current in part of the motor.
+
+DC motors were the first form of motor widely used, as they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are currently used in propulsion of electric vehicles, elevator and hoists, and in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications.
+![](https://img.favpng.com/0/10/11/dc-motor-electric-motor-electricity-direct-current-motor-controller-png-favpng-3Jx4YNpFbiHHU6Z0X2LA3qJ8N.jpg)
+
+
+## 3.Stepper motor
+
+
+A stepper motor, also known as step motor or stepping motor, is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
+
+Switched reluctance motors are very large stepping motors with a reduced pole count, and generally are closed-loop commutated.
+
+https://rukminim1.flixcart.com/image/704/704/jdj4k280/learning-toy/g/y/s/stepper-motor-5v-robocraze-original-imaf28g3ce6xysar.jpeg?q=70
+
+## 4.Servo motor
+A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
+
+Servomotors are not a specific class of motor, although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.
+![](https://circuitdigest.com/sites/default/files/field/image/Servo-Motor.jpg)
+
+
+
+## 5.Burette
+
+
+
+## 6.Burette stand
+
+
+
+## 7.Conical flask or beaker
+
+
+## 8.Color sensor
+
+
+## 9.Buzzer
+
+
+
+##10.LED light
+
+
+
+##11.Jumper wire
+
+
+
+
+##12.Relay module
+
+
+
+##13.Stepper motor driver
+
+Stepper motors enable accurate positioning with ease. They are used in various types of equipment for accurate rotation angle and speed control using pulse signals. Stepper motors generate high torque with a compact body, and are ideal for quick acceleration and response. Stepper motors also hold their position at stop, due to their mechanical design. Stepper motor solutions consist of a driver (takes pulse signals in and converts them to motor motion) and a stepper motor.
+
+![](https://www.makerfabs.com/image/cache/makerfabs/ULN2003%20Stepper%20Motor%20Driver/ULN2003%20Stepper%20Motor%20Driver_1-1000x750.jpg)
