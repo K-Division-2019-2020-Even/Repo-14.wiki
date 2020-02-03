@@ -177,17 +177,27 @@ Definition of burette
 ![](https://cdn11.bigcommerce.com/s-3fd3md1ghs/images/stencil/1280x1280/products/27453/8392/MB27A__68473.1561069479.jpg?c=2&imbypass=on)
 
 
-## 11.Jumper wire
+## 10.Jumper wire
 
 ![](https://images-na.ssl-images-amazon.com/images/I/81iaEqYHO2L._SL1500_.jpg)
 
 
-## 12.Relay module
+## 11.Relay module
 
 ![](https://i1.wp.com/centrado-tech.com/wp-content/uploads/2019/09/I-j-Relay-Module-5V-10A-2-Channel-Relay-Module.jpg?fit=650%2C650&ssl=1)
 
-## 13.Stepper motor driver
+## 12.Stepper motor driver
 
 Stepper motors enable accurate positioning with ease. They are used in various types of equipment for accurate rotation angle and speed control using pulse signals. Stepper motors generate high torque with a compact body, and are ideal for quick acceleration and response. Stepper motors also hold their position at stop, due to their mechanical design. Stepper motor solutions consist of a driver (takes pulse signals in and converts them to motor motion) and a stepper motor.
 
 ![](https://www.makerfabs.com/image/cache/makerfabs/ULN2003%20Stepper%20Motor%20Driver/ULN2003%20Stepper%20Motor%20Driver_1-1000x750.jpg)
+|Slno|Components or parts|
+1.Arduino UNO
+2.DC motor
+3.Stepper motor
+4.Servo motor
+5.Color sensor
+6.Buzzer
+7.Jumper wire
+8.Relay module
+9.Stepper motor driver
