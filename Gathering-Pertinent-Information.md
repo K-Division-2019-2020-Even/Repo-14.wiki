@@ -1,4 +1,6 @@
-# 1. AUTOMATIC TITRATING MACHINE
+# Existing solution and DIY projects
+
+##  1. AUTOMATIC TITRATING MACHINE
 
 This is a process that first semester Chemistry students are all too familiar with. You place an erlenmeyer flask or beaker containing a known volume of an acid with an unknown pH with a little indicator like phenolphthalein under a burette containing a strong base with a known molarity or pH. Slowly you drip the base into the acid, mixing it frequently until the indicator just turns pink. At that point, you can use the known pH of your base, and the amounts of acid and base used in your reaction to calculate the original pH or molarity of your acid.
 
@@ -96,17 +98,15 @@ Burette factor, start criteria, stop criteria, Dilution factor, Titration no. Da
 ![](https://cdn.instructables.com/FKT/JOWM/IIAMC4NR/FKTJOWMIIAMC4NR.LARGE.jpg?auto=webp&frame=1&fit=bounds)
 ![](https://cdn.instructables.com/FLV/HB5F/IIAMC4NS/FLVHB5FIIAMC4NS.LARGE.jpg?auto=webp&frame=1&crop=3:2&width=413&fit=bounds)
 
-1.An Arduino
-
-2.A steppermotor
-
-3.A steppermotor driver
-
-4.An LCD keypad shield
-
-5.A syringe
-
-6.materials for the casing
+|Slno|Component|Cost|
+|---|-----------|----|
+|1.|Arduino|800|
+|2.|Steppermotor|120|
+|3.|Steppermotor driver|80|
+|4.|DC Motor|160|
+|5.|Servo motor|95|
+|6.|Color sensor|250|
+|7.|Materials required for casing|--|
 ## Step 2: Assembly
 ![](https://cdn.instructables.com/FBQ/DJTT/IHXTHJBD/FBQDJTTIHXTHJBD.LARGE.jpg?auto=webp&frame=1&fit=bounds)
 Electronics:
