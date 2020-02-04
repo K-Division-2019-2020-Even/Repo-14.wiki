@@ -201,3 +201,9 @@ Stepper motors enable accurate positioning with ease. They are used in various t
 7.Jumper wire
 8.Relay module
 9.Stepper motor driver
+
+# Reference links:
+https://www.instructables.com/id/Automated-Titration-Machine/
+https://www.youtube.com/watch?v=HBcFbGW2SN0
+https://www.youtube.com/watch?v=OcXeSKKMRf0
+https://www.youtube.com/watch?v=fPWrMjWLp9U
