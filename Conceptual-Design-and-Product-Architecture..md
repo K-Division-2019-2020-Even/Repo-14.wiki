@@ -28,4 +28,14 @@
 2. Beaker handling unit.
 3. Indicating unit.
 4. Power recieving unit.
-                                         
+
+## Morphological chart:
+
+
+|Sl no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|-----|---------|------|------|------|------|
+|1|Dropping solution|Gear motor|Stepper rank|Servo motor|Toy motor|
+|2|Stirring/Shake solution|Dc motor|Rotatable plate|Stepper motor|Vibrator|
+|3|Detect color change|IR sensor|TCS230|Spark fun RGB light sensor ISL29125|TCS 34725|
+|4|Hold burette|Standard Burette holder|Robotic Arm|-|-|
+|5|Alert User|LED light|Buzzer|Speaker|Vibrator|           
