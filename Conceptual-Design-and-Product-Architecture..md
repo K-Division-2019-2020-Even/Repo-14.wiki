@@ -23,6 +23,9 @@
 ![](https://github.com/K-Division-2019-2020-Even/Repo-14/blob/master/function%20tree2.1.jpg?raw=true)
 # 2.3 FUNCTION CLUSTERING:
 ![](https://github.com/K-Division-2019-2020-Even/Repo-14/blob/master/function%20tree1.jpg?raw=true)
+
+
+
 2.3.1 CONCEPT IDENTIFIED:
 1. Burette handling unit.
 2. Beaker handling unit.
