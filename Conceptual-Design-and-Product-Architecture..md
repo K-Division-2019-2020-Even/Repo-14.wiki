@@ -22,7 +22,7 @@
 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-14/blob/master/function%20tree2.1.jpg?raw=true)
 # 2.3 FUNCTION CLUSTERING:
-![](https://github.com/K-Division-2019-2020-Even/Repo-14/blob/master/conceptual%20desighn.jpg?raw=true)
+![](https://github.com/K-Division-2019-2020-Even/Repo-14/blob/master/ft2.1.jpg?raw=true)
 
 
 
