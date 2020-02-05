@@ -37,8 +37,8 @@
 
 |Sl no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|---------|------|------|------|------|
-|1|Dropping solution|Gear motor![](https://5.imimg.com/data5/DD/NO/MY-47990942/motor-2-500x500.jpg)|Stepper rank![](https://cdn-shop.adafruit.com/1200x900/324-03.jpg)|Servo motor![](https://5.imimg.com/data5/JX/FK/MY-64433851/sg90-servo-motor-500x500.jpg)|Toy motor|
+|1|Dropping solution|Gear motor![](https://5.imimg.com/data5/DD/NO/MY-47990942/motor-2-500x500.jpg)|Stepper rank|Servo motor|Toy motor|
 |2|Stirring/Shake solution|Dc motor|Rotatable plate|Stepper motor![](https://cdn-shop.adafruit.com/1200x900/324-03.jpg)|Vibrator|
 |3|Detect color change|IR sensor|TCS230|Spark fun RGB light sensor ISL29125|TCS 34725|
 |4|Hold burette|Standard Burette holder|Robotic Arm|-|-|
-|5|Alert User|LED light|Buzzer|LED display|Vibrator|           
+|5|Alert User|LED light|Buzzer|LED display![](https://github.com/K-Division-2019-2020-Even/Repo-14/blob/master/16-x-2-lcd-display-500x500.jpg?raw=true)|Vibrator|
