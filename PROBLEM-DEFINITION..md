@@ -36,6 +36,7 @@ A pharmaceutical company handles many analytical tests everyday. Titration is si
 |3|Machine should be of higher accuracy and efficiency|
 |4|Machine should work on domestic electric supply|
 |5|Machine may not be portable(fixed)|
+|6|Machine should cost less|
 
 ### Problem Definition Version(1.1)
 Design a semi automatic, user friendly titrating machine of higher accuracy and efficiency which should be capable of working on domestic electric supply which is fixed to a specified spot.
