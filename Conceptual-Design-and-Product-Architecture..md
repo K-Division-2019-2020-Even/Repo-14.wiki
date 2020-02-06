@@ -94,9 +94,9 @@
 |   |Domestic power supply| 0   | It works on domestic power supply.   |     |
 |   |Fixed  |  -4   | Made up of lighter components.    |      |
 |Concept 4| | | |
-|  |Semi automatic|   0  |     |        |
-|   | User friendly |    -16 |     |     |
-|   |Cost |  -7   |      |     |
-|   | Accuracy|   7 |    |    |
-|   |Domestic power supply|0    |    |     |
-|   |Fixed  |    0 |     |      |
+|  |Semi automatic|   0  |  Solution should be poured into burette manually.   |        |
+|   | User friendly |    -16 |  Makes use of complicated materials   |     |
+|   |Cost |  -7   |    Magnetic stirrer itself costs very high.  |     |
+|   | Accuracy|   7 |  Magnetic stirrer mixes the solution accurately.  |    |
+|   |Domestic power supply|0    | It works on domestic power supply.   |     |
+|   |Fixed  |    0 |   As complex materials are used,so it is fixed.  |      |
