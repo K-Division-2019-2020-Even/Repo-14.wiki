@@ -32,5 +32,71 @@
 3. Indicating unit.
 4. Power recieving unit.
 
-## Morphological chart:
+# 2.4  Morphological chart:
 ![](https://github.com/K-Division-2019-2020-Even/Repo-14/blob/master/morfological%20chart.jpg?raw=true)
+
+
+# 2.5 Concept generation:
+## 2.5.1 Concept 1:
+## 2.5.2 Concept 2:
+## 2.5.3 Concept 3:
+## 2.5.4 Concept 4:
+
+# 2.6 Concept selection 
+2.6.1 Weightage to objectives
+
+|sr.n|Objective|Weightage|
+|----|---------|---------|
+|1|Semi automatic|9|
+|2|User friendly |8|
+|3|Cost|7|
+|4|Accuracy |7|
+|5|Domestic power supply|5|
+|6|Fixed|4|
+
+## PUGH chart:
+
+|Objectives|Weightage|Design idea 1|Design idea 2|design idea 3|design idea 4|
+|----------|---------|-------------|-------------|-------------|-------------|
+|Semi automatic|  9 |  0 |DATUM  | 0  |  0  |
+|User friendly |   8|   ++|   DATUM|-   | --   |
+|Cost          |   7|   ++|   DATUM| ++  |  -  |
+|Accuracy      |   7|   +|   DATUM|   +|    +|
+|Domestic power supply| 5 | 0  |  DATUM |0   |0   |
+|Fixed|  4 |    -|    DATUM|    -|     0|
+|+ Score|    |  37  | 0    |21    |7    |
+|- Score|    |    4|   0  |   12 |  23  |
+|Total|     |    33 |   0  |    9|    -16| 
+
+## 2.6.3 Justification
+
+|Design idea no| Objectives|Score given|Justification|
+|--------------|-----------|-----------|-------------|
+|Concept 1| | | |
+|  |Semi automatic| 0    |  The solution should be poured into burette manually   |        |
+|   | User friendly |  16   | It does not uses complicated components    |     |
+|   |Cost |    14 |   It is made up of materials which cost less   |     |
+|   | Accuracy|  7  |  As DC motor is used mixing takes place thoroughly  |    |
+|   |Domestic power supply|  0  | It is same as that of datum   |     |
+|   |Fixed  |   -4  |     |      |
+|Concept 2| | | |
+|  |Semi automatic|     |     |        |
+|   | User friendly |     |     |     |
+|   |Cost |     |      |     |
+|   | Accuracy|    |    |    |
+|   |Domestic power supply|    |    |     |
+|   |Fixed  |     |     |      |
+|Concept 3| | | |
+|  |Semi automatic|     |     |        |
+|   | User friendly |     |     |     |
+|   |Cost |     |      |     |
+|   | Accuracy|    |    |    |
+|   |Domestic power supply|    |    |     |
+|   |Fixed  |     |     |      |
+|Concept 4| | | |
+|  |Semi automatic|     |     |        |
+|   | User friendly |     |     |     |
+|   |Cost |     |      |     |
+|   | Accuracy|    |    |    |
+|   |Domestic power supply|    |    |     |
+|   |Fixed  |     |     |      |
