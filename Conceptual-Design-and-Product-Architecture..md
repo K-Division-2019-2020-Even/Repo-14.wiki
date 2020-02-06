@@ -73,30 +73,30 @@
 |Design idea no| Objectives|Score given|Justification|
 |--------------|-----------|-----------|-------------|
 |Concept 1| | | |
-|  |Semi automatic| 0    |  The solution should be poured into burette manually   |        |
-|   | User friendly |  16   | It does not uses complicated components    |     |
-|   |Cost |    14 |   It is made up of materials which cost less   |     |
-|   | Accuracy|  7  |  As DC motor is used mixing takes place thoroughly  |    |
-|   |Domestic power supply|  0  | It is same as that of datum   |     |
-|   |Fixed  |   -4  |     |      |
+|  |Semi automatic| 0    |  The solution should be poured into burette manually.  |        |
+|   | User friendly |  16   | It does not uses complicated components.    |     |
+|   |Cost |    14 |   It is made up of materials which cost less.   |     |
+|   | Accuracy|  7  |  As DC motor is used mixing takes place thoroughly.  |    |
+|   |Domestic power supply|  0  | It is same as that of datum.   |     |
+|   |Fixed  |   -4  |    It makes use of lighter material. |      |
 |Concept 2| | | |
-|  |Semi automatic|     |     |        |
-|   | User friendly |     |     |     |
-|   |Cost |     |      |     |
-|   | Accuracy|    |    |    |
-|   |Domestic power supply|    |    |     |
-|   |Fixed  |     |     |      |
+|  |Semi automatic|    0 |    Solution has to be poured into burette manually. |        |
+|   | User friendly | 0    |     |     |
+|   |Cost |   0  | It makes use of rotatable plate hence costs high.     |     |
+|   | Accuracy|  0  |   As the plate itself rotates there is partial dissolution. |    |
+|   |Domestic power supply|   0 | Works on domestic power supply.   |     |
+|   |Fixed  | 0    | Complicated materials are used hence fixed.   |      |
 |Concept 3| | | |
-|  |Semi automatic|     |     |        |
-|   | User friendly |     |     |     |
-|   |Cost |     |      |     |
-|   | Accuracy|    |    |    |
-|   |Domestic power supply|    |    |     |
-|   |Fixed  |     |     |      |
+|  |Semi automatic| 0    |  Solution should filled into Burette manually. |        |
+|   | User friendly | -8    |   As stirrer stand bends,it is complicated to handle.  |     |
+|   |Cost | 14    |  Makes use of standard components.    |     |
+|   | Accuracy|7    |  As mixer works on Dc motor the solution is mixed thoroughly.  |    |
+|   |Domestic power supply| 0   | It works on domestic power supply.   |     |
+|   |Fixed  |  -4   | Made up of lighter components.    |      |
 |Concept 4| | | |
-|  |Semi automatic|     |     |        |
-|   | User friendly |     |     |     |
-|   |Cost |     |      |     |
-|   | Accuracy|    |    |    |
-|   |Domestic power supply|    |    |     |
-|   |Fixed  |     |     |      |
+|  |Semi automatic|   0  |     |        |
+|   | User friendly |    -16 |     |     |
+|   |Cost |  -7   |      |     |
+|   | Accuracy|   7 |    |    |
+|   |Domestic power supply|0    |    |     |
+|   |Fixed  |    0 |     |      |
