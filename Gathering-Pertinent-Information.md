@@ -211,3 +211,21 @@ https://www.youtube.com/watch?v=OcXeSKKMRf0
 
 https://www.youtube.com/watch?v=fPWrMjWLp9U
 
+https://www.arduino.cc/en/guide/introduction
+
+https://www.youtube.com/watch?v=1R3fqSFCAjM
+
+https://www.youtube.com/watch?v=YyBg-mhZsEA&feature=youtu.be
+
+https://www.youtube.com/watch?v=g5z6EaT46iA&feature=youtu.be
+
+https://www.youtube.com/watch?v=TgceFVkTrR4&feature=youtu.be
+
+https://www.youtube.com/watch?v=CdVVoIOWFUg&feature=youtu.be
+
+https://www.youtube.com/watch?v=2FpxtP_Uqrw&feature=youtu.be
+
+
+
+
+
