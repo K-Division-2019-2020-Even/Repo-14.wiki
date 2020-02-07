@@ -106,7 +106,7 @@ Burette factor, start criteria, stop criteria, Dilution factor, Titration no. Da
 |4.|DC Motor|160|
 |5.|Servo motor|95|
 |6.|Color sensor|250|
-|7.|Materials required for casing|--|
+|7.|Materials required for casing|400|
 ## Step 2: Assembly
 ![](https://cdn.instructables.com/FBQ/DJTT/IHXTHJBD/FBQDJTTIHXTHJBD.LARGE.jpg?auto=webp&frame=1&fit=bounds)
 Electronics:
@@ -204,6 +204,10 @@ Stepper motors enable accurate positioning with ease. They are used in various t
 
 # Reference links:
 https://www.instructables.com/id/Automated-Titration-Machine/
+
 https://www.youtube.com/watch?v=HBcFbGW2SN0
+
 https://www.youtube.com/watch?v=OcXeSKKMRf0
+
 https://www.youtube.com/watch?v=fPWrMjWLp9U
+
