@@ -38,9 +38,13 @@
 
 # 2.5 Concept generation:
 ## 2.5.1 Concept 1:
+![](https://github.com/K-Division-2019-2020-Even/Repo-14/blob/master/design%201.jpg?raw=true)
 ## 2.5.2 Concept 2:
+
 ## 2.5.3 Concept 3:
+![](https://github.com/K-Division-2019-2020-Even/Repo-14/blob/master/design%203.jpg?raw=true)
 ## 2.5.4 Concept 4:
+![](https://github.com/K-Division-2019-2020-Even/Repo-14/blob/master/design%204.jpg?raw=true)
 
 # 2.6 Concept selection 
 2.6.1 Weightage to objectives
